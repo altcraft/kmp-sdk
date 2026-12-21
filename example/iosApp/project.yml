@@ -1,0 +1,72 @@
+name: AltcraftKmpExample
+options:
+  bundleIdPrefix: com.altcraft.example
+  deploymentTarget:
+    iOS: "13.0"
+  createIntermediateGroups: true
+packages:
+  kmp-sdk:
+    path: ../..
+  ios-sdk:
+    url: https://github.com/altcraft/ios-sdk
+    exactVersion: 2.0.1
+targets:
+  AltcraftKmpExample:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    configFiles:
+      Debug: Configs/Config.xcconfig
+      Release: Configs/Config.xcconfig
+    dependencies:
+      - package: kmp-sdk
+        product: kmp-sdk
+      - target: AltcraftKmpNotificationService
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.altcraft.kmp.app
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: Sources/AltcraftKmpExample.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Sources/Info.plist
+        SWIFT_VERSION: "5.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "13.0"
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        FRAMEWORK_SEARCH_PATHS:
+          - $(inherited)
+          - $(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)
+        OTHER_LDFLAGS:
+          - $(inherited)
+          - -framework
+          - Shared
+    preBuildScripts:
+      - name: Build Kotlin Shared
+        script: |
+          cd "$SRCROOT/../.."
+          ./gradlew :example:shared:embedAndSignAppleFrameworkForXcode
+        basedOnDependencyAnalysis: false
+  AltcraftKmpNotificationService:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: NotificationService
+    configFiles:
+      Debug: Configs/Config.xcconfig
+      Release: Configs/Config.xcconfig
+    dependencies:
+      - package: ios-sdk
+        product: AltcraftCore
+      - package: ios-sdk
+        product: AltcraftPush
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.altcraft.kmp.app.pushServiceModules
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: NotificationService/NotificationService.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: NotificationService/Info.plist
+        SWIFT_VERSION: "5.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "13.0"
+        SKIP_INSTALL: YES

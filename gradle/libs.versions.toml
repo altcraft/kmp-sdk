@@ -1,0 +1,36 @@
+[versions]
+agp = "8.10.1"
+kotlin = "2.2.21"
+compose = "1.10.3"
+activityCompose = "1.10.1"
+altcraftAndroid = "1.0.1"
+coroutines = "1.10.2"
+androidxAnnotation = "1.9.1"
+androidxStartup = "1.2.0"
+serialization = "1.7.3"
+googleGmsGoogleServices = "4.4.3"
+firebaseBom = "34.19.0"
+
+[libraries]
+altcraft-android-core = { module = "com.altcraft:android-sdk-core", version.ref = "altcraftAndroid" }
+altcraft-android-push = { module = "com.altcraft:android-sdk-push", version.ref = "altcraftAndroid" }
+altcraft-android-target = { module = "com.altcraft:android-sdk-target", version.ref = "altcraftAndroid" }
+altcraft-android-profile = { module = "com.altcraft:android-sdk-profile", version.ref = "altcraftAndroid" }
+altcraft-android-inapp = { module = "com.altcraft:android-sdk-inapp", version.ref = "altcraftAndroid" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serialization" }
+androidx-annotation = { module = "androidx.annotation:annotation", version.ref = "androidxAnnotation" }
+androidx-startup = { module = "androidx.startup:startup-runtime", version.ref = "androidxStartup" }
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
+firebase-messaging = { module = "com.google.firebase:firebase-messaging" }
+
+[plugins]
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "compose" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+android-application = { id = "com.android.application", version.ref = "agp" }
+google-gms-google-services = { id = "com.google.gms.google-services", version.ref = "googleGmsGoogleServices" }

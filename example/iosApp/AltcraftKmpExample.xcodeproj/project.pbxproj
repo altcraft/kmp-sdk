@@ -1,0 +1,578 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F8541E62E0619C72E0CC0FB /* AltcraftKmpNotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9661866202731DE7D57E6736 /* AltcraftKmpNotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3C4B03E671ED7CD37D1BF516 /* AltcraftCore in Frameworks */ = {isa = PBXBuildFile; productRef = B39AB0F654B51ACF7DEF0935 /* AltcraftCore */; };
+		4658E1CFBF94918F4910EAD1 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140A7243CA0EA390C43A9020 /* NotificationService.swift */; };
+		6110B9A0377FF8CE1915DE57 /* AltcraftPush in Frameworks */ = {isa = PBXBuildFile; productRef = 2699F0EB6BF2C59DCB76AE25 /* AltcraftPush */; };
+		87B295CF82E57D0F641233D4 /* kmp-sdk in Frameworks */ = {isa = PBXBuildFile; productRef = 86B37400D0C7B44318020D89 /* kmp-sdk */; };
+		BC2FA575F606B052FDF6FE62 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6E39769306A51F77FBEA449C /* Assets.xcassets */; };
+		C0AC2A0D40D483A2741B2782 /* AltcraftKmpExampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9592EBF2CA4E6CB48D1FD43 /* AltcraftKmpExampleApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		755C7DD10A916F875673C1F9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9850A2B90C875E51A2B780F4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 801D6C7C0BCB7C65B1B65BB7;
+			remoteInfo = AltcraftKmpNotificationService;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		5E8D5B630AC99E96D56944B2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0F8541E62E0619C72E0CC0FB /* AltcraftKmpNotificationService.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		140A7243CA0EA390C43A9020 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		1C55B0B89E76577730465D0E /* AltcraftKmpExample.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AltcraftKmpExample.entitlements; sourceTree = "<group>"; };
+		483A860B215000957A10CD59 /* AltcraftKmpExample.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AltcraftKmpExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E39769306A51F77FBEA449C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		954CEF4F129DC73CD2A6365B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9661866202731DE7D57E6736 /* AltcraftKmpNotificationService.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = AltcraftKmpNotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2077FC6D243B040E510AFBA /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		CD619562AA5DB4C3E750F25D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E9592EBF2CA4E6CB48D1FD43 /* AltcraftKmpExampleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AltcraftKmpExampleApp.swift; sourceTree = "<group>"; };
+		F77B92CF7D58344DAFD72409 /* kmp-sdk-mobile */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "kmp-sdk-mobile"; path = ../..; sourceTree = SOURCE_ROOT; };
+		FCB88DA46893C501A27867DA /* NotificationService.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NotificationService.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8840A9CE3D5B8EC3348D04FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87B295CF82E57D0F641233D4 /* kmp-sdk in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		909530A5470FE972BDB45F72 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C4B03E671ED7CD37D1BF516 /* AltcraftCore in Frameworks */,
+				6110B9A0377FF8CE1915DE57 /* AltcraftPush in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0D1ACFAA663B03EB1C7E225E /* Configs */ = {
+			isa = PBXGroup;
+			children = (
+				B2077FC6D243B040E510AFBA /* Config.xcconfig */,
+			);
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		17850959CBCB4F716FB0DCD2 /* NotificationService */ = {
+			isa = PBXGroup;
+			children = (
+				CD619562AA5DB4C3E750F25D /* Info.plist */,
+				FCB88DA46893C501A27867DA /* NotificationService.entitlements */,
+				140A7243CA0EA390C43A9020 /* NotificationService.swift */,
+			);
+			path = NotificationService;
+			sourceTree = "<group>";
+		};
+		1BEB932CB62E88BFD60E2B01 = {
+			isa = PBXGroup;
+			children = (
+				0D1ACFAA663B03EB1C7E225E /* Configs */,
+				17850959CBCB4F716FB0DCD2 /* NotificationService */,
+				355F45EEC8B31324DFF6D3FA /* Packages */,
+				E6AB587AF49E03AF1D836655 /* Sources */,
+				366F9722133DA5C071CDD350 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		355F45EEC8B31324DFF6D3FA /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				F77B92CF7D58344DAFD72409 /* kmp-sdk-mobile */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		366F9722133DA5C071CDD350 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				483A860B215000957A10CD59 /* AltcraftKmpExample.app */,
+				9661866202731DE7D57E6736 /* AltcraftKmpNotificationService.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E6AB587AF49E03AF1D836655 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1C55B0B89E76577730465D0E /* AltcraftKmpExample.entitlements */,
+				E9592EBF2CA4E6CB48D1FD43 /* AltcraftKmpExampleApp.swift */,
+				6E39769306A51F77FBEA449C /* Assets.xcassets */,
+				954CEF4F129DC73CD2A6365B /* Info.plist */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		801D6C7C0BCB7C65B1B65BB7 /* AltcraftKmpNotificationService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D14543C5A75503E42E360537 /* Build configuration list for PBXNativeTarget "AltcraftKmpNotificationService" */;
+			buildPhases = (
+				AB19A29F7A660C3BA20A370C /* Sources */,
+				909530A5470FE972BDB45F72 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AltcraftKmpNotificationService;
+			packageProductDependencies = (
+				B39AB0F654B51ACF7DEF0935 /* AltcraftCore */,
+				2699F0EB6BF2C59DCB76AE25 /* AltcraftPush */,
+			);
+			productName = AltcraftKmpNotificationService;
+			productReference = 9661866202731DE7D57E6736 /* AltcraftKmpNotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E18B905551F952789A111562 /* AltcraftKmpExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0EC9E943356EF8D177118D6A /* Build configuration list for PBXNativeTarget "AltcraftKmpExample" */;
+			buildPhases = (
+				1C0D5A4BD273A83964A4757F /* Build Kotlin Shared */,
+				1F1ABF4A85570A9A5A4C874D /* Sources */,
+				BD3033176583A1C5660687CC /* Resources */,
+				8840A9CE3D5B8EC3348D04FB /* Frameworks */,
+				5E8D5B630AC99E96D56944B2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BA7EF627777D3D6F1B590755 /* PBXTargetDependency */,
+			);
+			name = AltcraftKmpExample;
+			packageProductDependencies = (
+				86B37400D0C7B44318020D89 /* kmp-sdk */,
+			);
+			productName = AltcraftKmpExample;
+			productReference = 483A860B215000957A10CD59 /* AltcraftKmpExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9850A2B90C875E51A2B780F4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					801D6C7C0BCB7C65B1B65BB7 = {
+						ProvisioningStyle = Automatic;
+					};
+					E18B905551F952789A111562 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D86CF711908755FA81A74545 /* Build configuration list for PBXProject "AltcraftKmpExample" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1BEB932CB62E88BFD60E2B01;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CC2A20D7E142C7A2EFF27319 /* XCRemoteSwiftPackageReference "ios-sdk" */,
+				50D9694390A54C7BC970C9F4 /* XCLocalSwiftPackageReference "../.." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 366F9722133DA5C071CDD350 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E18B905551F952789A111562 /* AltcraftKmpExample */,
+				801D6C7C0BCB7C65B1B65BB7 /* AltcraftKmpNotificationService */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BD3033176583A1C5660687CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC2FA575F606B052FDF6FE62 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1C0D5A4BD273A83964A4757F /* Build Kotlin Shared */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build Kotlin Shared";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cd \"$SRCROOT/../..\"\n./gradlew :example:shared:embedAndSignAppleFrameworkForXcode\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1F1ABF4A85570A9A5A4C874D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0AC2A0D40D483A2741B2782 /* AltcraftKmpExampleApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB19A29F7A660C3BA20A370C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4658E1CFBF94918F4910EAD1 /* NotificationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BA7EF627777D3D6F1B590755 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 801D6C7C0BCB7C65B1B65BB7 /* AltcraftKmpNotificationService */;
+			targetProxy = 755C7DD10A916F875673C1F9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		23C50392CFB84274FDC41A26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4A434B444196AF0C9146F347 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B2077FC6D243B040E510AFBA /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/AltcraftKmpExample.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Shared,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.altcraft.kmp.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		57413C6773E21A9D8FC9B81D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B2077FC6D243B040E510AFBA /* Config.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.altcraft.kmp.app.pushServiceModules;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		654D4AA3A4D7225EF72B3FA9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B2077FC6D243B040E510AFBA /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/AltcraftKmpExample.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Shared,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.altcraft.kmp.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8882417E2594259FB6E89FFE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E7E3B4216367A4DC936EF71A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B2077FC6D243B040E510AFBA /* Config.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.altcraft.kmp.app.pushServiceModules;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0EC9E943356EF8D177118D6A /* Build configuration list for PBXNativeTarget "AltcraftKmpExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A434B444196AF0C9146F347 /* Debug */,
+				654D4AA3A4D7225EF72B3FA9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D14543C5A75503E42E360537 /* Build configuration list for PBXNativeTarget "AltcraftKmpNotificationService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7E3B4216367A4DC936EF71A /* Debug */,
+				57413C6773E21A9D8FC9B81D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D86CF711908755FA81A74545 /* Build configuration list for PBXProject "AltcraftKmpExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8882417E2594259FB6E89FFE /* Debug */,
+				23C50392CFB84274FDC41A26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		50D9694390A54C7BC970C9F4 /* XCLocalSwiftPackageReference "../.." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CC2A20D7E142C7A2EFF27319 /* XCRemoteSwiftPackageReference "ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/altcraft/ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 2.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2699F0EB6BF2C59DCB76AE25 /* AltcraftPush */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC2A20D7E142C7A2EFF27319 /* XCRemoteSwiftPackageReference "ios-sdk" */;
+			productName = AltcraftPush;
+		};
+		86B37400D0C7B44318020D89 /* kmp-sdk */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = "kmp-sdk";
+		};
+		B39AB0F654B51ACF7DEF0935 /* AltcraftCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC2A20D7E142C7A2EFF27319 /* XCRemoteSwiftPackageReference "ios-sdk" */;
+			productName = AltcraftCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9850A2B90C875E51A2B780F4 /* Project object */;
+}

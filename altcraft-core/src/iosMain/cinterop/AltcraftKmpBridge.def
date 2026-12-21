@@ -1,0 +1,3 @@
+language = Objective-C
+package = com.altcraft.kmp.core.bridge
+modules = AltcraftKmpBridge
